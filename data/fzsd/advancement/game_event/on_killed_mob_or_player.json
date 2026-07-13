@@ -17,7 +17,7 @@
                             "condition": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
-                                "type": "#fzsd:ignore_on_player_killed_entity"
+                                "minecraft:entity_type": "#fzsd:ignore_on_player_killed_entity"
                             }
                         }
                     }

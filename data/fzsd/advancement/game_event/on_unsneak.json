@@ -16,8 +16,7 @@
                             "flags": {
                                 "is_sneaking": false
                             },
-                            "type_specific": {
-                                "type": "player",
+                            "minecraft:type_specific/player": {
                                 "advancements": {
                                     "fzsd:game_event/on_sneak": true
                                 }

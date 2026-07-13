@@ -11,7 +11,7 @@
                     }
                 ],
                 "entity": {
-                    "type": "#fzsd:shearable"
+                    "minecraft:entity_type": "#fzsd:shearable"
                 },
                 "item": {
                     "items": "#fzsd:tool/shears"

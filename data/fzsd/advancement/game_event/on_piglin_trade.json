@@ -11,7 +11,7 @@
                     }
                 ],
                 "entity": {
-                    "type": "minecraft:piglin",
+                    "minecraft:entity_type": "minecraft:piglin",
                     "flags": {
                         "is_baby": false
                     }
