@@ -1,0 +1,10 @@
+{
+    "pack": {
+        "description": "FZ Survival Datapack 3.1 | Author: Harvey_Husky",
+        "pack_format": 107,
+        "supported_formats": {
+            "min_inclusive": 107,
+            "max_inclusive": 107
+        }
+    }
+}
